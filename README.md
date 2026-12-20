@@ -31,6 +31,8 @@ AI 那部分写在「有余力」一档。所以我练的顺序是：先传统�
     vision/dataset/images/       我自己拍的照片
     vision/dataset/labels/       YOLO 格式标注（一个物体一行）+ classes.txt
     vision/样例照片/              脚本合成的顺光 / 逆光 / 夜晚三张样例图（**不是真照片**）
+    vision/色块识别/              考核 色块识别.py + shuru/（7 张输入照片）+ shuchu/（结果图）
+    vision/YOLO识别/              shibie daima code.py + input/ + output/（yolov8n 预训练批量推理）
 
 ## 怎么跑
 
